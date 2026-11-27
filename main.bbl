@@ -19,95 +19,48 @@
 
 \refsection{0}
   \datalist[entry]{anyt/global//global/global/global}
-    \entry{GRA14}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=c7d880d2e447bb5b8b677bf93e2eac4a}{%
-           family={Graeber},
-           familyi={G\bibinitperiod},
-           given={Dietmar\bibnamedelima Richard},
-           giveni={D\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+    \entry{FlosdorffHilgarth2005_Energieverteilung}{book}{}{}
+      \name{author}{2}{}{%
+        {{hash=9b8790362fe676807fc315060e218f7a}{%
+           family={Flosdorff},
+           familyi={F\bibinitperiod},
+           given={René},
+           giveni={R\bibinitperiod}}}%
+        {{hash=2ed5ebc07188df1e568522ddc586c6dd}{%
+           family={Hilgarth},
+           familyi={H\bibinitperiod},
+           given={Günther},
+           giveni={G\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Wiesbaden}%
       }
       \list{publisher}{1}{%
-        {Springer Fachmedien}%
+        {Vieweg+Teubner Verlag}%
       }
-      \strng{namehash}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{fullhash}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{fullhashraw}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{bibnamehash}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{authorbibnamehash}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{authornamehash}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{authorfullhash}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \strng{authorfullhashraw}{c7d880d2e447bb5b8b677bf93e2eac4a}
-      \field{labelalpha}{GRA14}
-      \field{sortinit}{G}
-      \field{sortinithash}{32d67eca0634bf53703493fb1090a2e8}
+      \strng{namehash}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{fullhash}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{fullhashraw}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{bibnamehash}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{authorbibnamehash}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{authornamehash}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{authorfullhash}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \strng{authorfullhashraw}{4fb7292cdc38a4243b1774aa2c46ba2a}
+      \field{labelalpha}{FLO05}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
-      \field{title}{Handel mit Strom aus erneuerbaren Energien}
-      \field{year}{2014}
-      \verb{doi}
-      \verb \url{10.1007/978-3-658-05941-5}
-      \endverb
-    \endentry
-    \entry{destatis:bruttostromerzeugung}{misc}{}{}
-      \name{author}{1}{}{%
-        {{hash=947ee32c487e354aa6369f180dd2ec0f}{%
-           family={{Statistisches Bundesamt (Destatis)}},
-           familyi={S\bibinitperiod}}}%
-      }
-      \strng{namehash}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{fullhash}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{fullhashraw}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{bibnamehash}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{authorbibnamehash}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{authornamehash}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{authorfullhash}{947ee32c487e354aa6369f180dd2ec0f}
-      \strng{authorfullhashraw}{947ee32c487e354aa6369f180dd2ec0f}
-      \field{labelalpha}{STA24}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{howpublished}{\url{https://www.destatis.de/DE/Themen/Branchen-Unternehmen/Energie/Erzeugung/Tabellen/bruttostromerzeugung.html}}
-      \field{note}{Online; abgerufen am 10. November 2025}
-      \field{title}{Bruttostromerzeugung}
-      \field{urlday}{29}
-      \field{urlmonth}{6}
-      \field{urlyear}{2024}
-      \field{year}{2024}
-      \field{urldateera}{ce}
-    \endentry
-    \entry{SYN16}{book}{}{}
-      \name{author}{1}{}{%
-        {{hash=196ad2a57ca2d173388d18a2a76f46da}{%
-           family={Synwoldt},
-           familyi={S\bibinitperiod},
-           given={Christian},
-           giveni={C\bibinitperiod}}}%
-      }
-      \list{publisher}{1}{%
-        {Springer Vieweg}%
-      }
-      \strng{namehash}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{fullhash}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{fullhashraw}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{bibnamehash}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{authorbibnamehash}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{authornamehash}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{authorfullhash}{196ad2a57ca2d173388d18a2a76f46da}
-      \strng{authorfullhashraw}{196ad2a57ca2d173388d18a2a76f46da}
-      \field{labelalpha}{SYN16}
-      \field{sortinit}{S}
-      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
-      \field{labelnamesource}{author}
-      \field{labeltitlesource}{title}
-      \field{title}{Dezentrale Energieversorgung mit regenerativen Energien: Technik, Märkte, kommunale Perspektiven}
-      \field{year}{2016}
-      \verb{doi}
-      \verb \url{10.1007/978-3-658-13047-3}
-      \endverb
+      \field{edition}{9}
+      \field{isbn}{978-3519364245}
+      \field{series}{Leitfaden der Elektrotechnik}
+      \field{title}{Elektrische Energieverteilung}
+      \field{year}{2005}
     \endentry
   \enddatalist
+  \missing{GRA14}
+  \missing{SYN16}
+  \missing{destatis:bruttostromerzeugung}
 \endrefsection
 \endinput
 

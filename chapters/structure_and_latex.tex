@@ -4,148 +4,18 @@
 
 \clearpage
 \vspace*{-1.1cm}
-\section{Einführung in die Nutzung der \LaTeX-Vorlage}
-\label{sec:einfuehrung}
-Dieses Dokument dient als Grundlage für die schriftliche Ausarbeitung der studentischen Arbeit. Nachfolgend werden die Systemvoraussetzungen zur Nutzung der Vorlage näher erläutert.
-\ifstrequal{\equal{\varOverleaf}{true}}{}{
-\subsection{Voraussetzungen zur Nutzung der \LaTeX-Vorlage}
-\label{subsec:voraussetzungen}
-\begin{enumerate}
-\item \LaTeX  Distribution muss installiert sein. 
-	\begin{itemize}[nolistsep]
-		\item Empfohlen wird MiK\TeX Live: \url{https://miktex.org/download}
-		\item Enthält bereits die wichtigsten Packages (fast alle)
-		\item Fehlende Packages können direkt installiert werden
-	\end{itemize}
-\item Editor muss installiert sein (z.B. Texmaker \url{http://www.xm1math.net/texmaker/}) und konfiguriert sein (.exe-Files von pdflatex [...] müssen evtl. verknüpft werden) 
-\item \texttt{Biber.exe} muss anstatt \texttt{Biblatex.exe} als Bibliografieprogramm eingestellt sein. \texttt{Biber} muss zur Aktualisierung des Literaturverzeichnisses ausgeführt werden. Dies kann beim Kompilieren geschehen. \label{biber}
-\end{enumerate}
-}
+\section{Grundlagen}
+\subsection{Vakuumleistungsschalter}
+Leistungsschalter sind elektrische Schaltgeräte, die dazu dienen, Stromkreise sowohl unter normalen Betriebsbedingungen als auch unter Fehlerbedingungen (z.B. Kurzschluss) zu schalten \cite{FlosdorffHilgarth2005_Energieverteilung}. Somit erfüllen Leistungsschalter eine wichtige Aufgabe, um nachgeschaltete elektrische Anlagen (z.B. Transformatoren in Schaltanlagen) vor Schäden zu schützen. 
+Eine Bauart dieser Schaltgeräte stellen Vakuumleistungsschalter dar, bei denen die Unterbrechung des Stromflusses in einer Vakuumschaltröhre erfolgt. Neben Vakuumleistungsschaltern gibt es noch weitere Möglichkeiten, Leistungsschalter zu realisieren, beispielsweise $\text{SF}_6$-isolierte Schalter, die anstelle des Vakuums das Gas SF6 (Schwefelhexafluorid) nutzen, um die Schaltkontakte im geöffneten Zustand voneinander zu isolieren. Aufgrund der physikalischen Eigenschaften des Vakuums, die in den folgenden Unterkapiteln genauer erklärt werden, lassen sich Vakuumleistungsschalter kompakt entwerfen. Außerdem ist der Wartungsaufwand im Gegensatz zu anderen 
 
-\subsection{Overleaf}
-\label{subsec:overleaf}
-Zur Verwendung in Overleaf \url{https://www.overleaf.com} die Zip Datei als Vorlage hoch\-laden. Anschließend in \texttt{extras/personal$\_$settings.tex} Overleaf auf \texttt{true} setzen und als Compiler \texttt{LuaLaTeX} auswählen. Ggf. muss das Main document auf \texttt{main.tex} um\-ge\-stellt werden.
-\begin{figure}[!htb]
-    \centering
-    \includegraphics[scale=.75]{figures/overleaf_menu.png}
-    \caption{Overleaf Menu}
-    \label{fig:overleaf}
-\end{figure}
-
-
-\subsection{Struktur der \LaTeX-Vorlage}
-\label{subsec:struktur}
-Aufbau des Dokuments
-\dirtree{% This % is required
-.1 main.tex.
-.2 literature.
-.3 bibliography.bib.
-.2 extras.
-.3 abbreviations.tex.
-.3 abstract.tex.
-.3 attachment.tex.
-.3 declaration.tex.
-.3 header.tex.
-.3 personal$\_$settings.tex.
-.3 titlepage.tex.
-.2 chapters.
-.3 another$\_$chapter.tex.
-.3 introduction.tex.
-.3 structure$\_$and$\_$latex.tex.
-.3 working$\_$with$\_$latex.tex.
-.3 hier ist in Kapitelform die grobe Struktur der Arbeit drin.
-.2 figures.
-.3 hier kommen die Abbildungen für die Arbeit rein.
-} 
-\vspace*{12pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{main.tex}
-	\item Präambeldokument (Masterdatei): muss kompiliert werden
-	\item Definition des Dokumentaufbaus und Abfolge der Dokumente
-	\item Werden weitere Kapitel erstellt, müssen diese hier eingefügt werden
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{literature/literature.bib}
-	\item Enthält Einträge der Bibliografie
-	\item Hinzufügen von Einträgen und Verwendung siehe Kapitel \ref{subsec:biblio}
-	\item Gestaltung der Bibliografie erfolgt in \texttt{extras/header.tex}
-	\item Zitierstil wird ebenfalls in \texttt{extras/header.tex} eingestellt (Option: citestyle); \\ 
-	gewünschter Institutsstil ist bereits voreingestellt
-	\item Package: Biblatex, backend=biber
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{extras/header.tex}
-	\item Aufruf von Packages und Einstellung der Packages
-	\item Konfiguration des Dokuments (Format, Verzeichnisse, Zitierweise, Farben ...)
-	\item bei Bedarf weiterer Packages können diese gerne hier eingefügt werden
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{extras/personal$\_$settings.tex}
-	\item Datei zur Eingabe persönlicher Daten: Name, Matrikelnummer, Titel der Arbeit etc
-	\item Die Informationen müssen am Anfang einmalig eingegeben werden
-	\item Werden im Anschluss in Form von Variablen für das gesamte Dokument übernommen
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-\item[]\hspace{-24pt}\texttt{extras/abbreviations.tex} 
-\item Enthält Einträge für Abkürzungs- und Symbolverzeichnis
-\item Hinzufügen von Einträgen und Verwendung siehe Kapitel \ref{subsec:abkue}
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{extras/titlepage.tex}
-	\item Enthält das Titelblatt der Arbeit gefüllt aus extras/personal$\_$settings.tex
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{extras/declaration.tex}
-	\item Enthält die Eidesstattliche Versicherung der Arbeit auf deutsch und englisch
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{extras/abstract.tex}
-	\item Enthält die Kurzfassung der Arbeit
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-	\item[]\hspace{-24pt}\texttt{extras/attachment.tex}
-	\item Der Anhang der Arbeit kommt hier rein
-\end{itemize}
-\vspace*{6pt}
-\begin{itemize}[nolistsep]
-\item[]\hspace{-24pt}\texttt{chapters/XXXXX.tex} 
-	\item Enthält den Inhalt zu den einzelnen Kapiteln der Arbeit
-	\item Diese werden an der passenden Stelle in main.tex eingefügt
-\end{itemize}
-
-
-\subsubsection{Dritte Gliederungsebene}
-\label{subsubsec:third_level}
-
-\blindtext[1]
-
-\paragraph{Dritte  Unterebene}
-An dieser Stelle soll nur darauf verwiesen werden, dass es eine dritte Unterebene bei den Kapitel gibt. Diese sollte allerdings nur verwendet werden, wenn es inhaltlich sinnvoll ist. Genauso sollte man darauf achten, keine einzelnen Unterkapitel zu erstellen.
-
-\paragraph{Allgemeiner Hinweis}
-Mit geschützten Leerzeichen \string(werden mit einer Tilde \string~ erzeugt\string) lassen sich Zeilenumbrüche verhindern. Zwischen einer Zahl und ihrer Einheit oder einem Prozentzeichen steht stets ein halbes geschütztes Leerzeichen. Dies lässt sich mit dem Befehl \textbackslash, einfügen. Alternativ kann dafür der Befehl \textbackslash SI \string{Zahl\string}\string{Einheit\string} genutzt werden. Die Leistung beträgt 10\,kW oder auch \SI{10.000}{W}.
-
-Durch Anwendung der Funktion {\glq Suchen und Ersetzen\grq} kann man z.~B. nach Fertigstellung der Schriftfassung Fehler wie das Vorliegen zweier aufeinanderfolgender Leerzeichen vermeiden: Einfach nach zwei Leerzeichen suchen und diese durch ein einzelnes Leerzeichen ersetzen.
-
-\subsection{Verweise}
-\label{subsec:verweise}
-Dieser Abschnitt behandelt Verweise auf andere Inhalte in der Arbeit oder externe Quellen. Auf alle Abbildungen, Tabellen und Formeln muss mit mindestens einem Querverweis im Text verwiesen werden. In der Regel sollte das auch vor dem Auftauchen der Abbildung/Tabelle/Formel geschehen. Darüber hinaus kann es für den Leser sehr hilfreich sein, wenn an bestimmten Stellen auf andere relevante Abschnitte oder Kapitel der Arbeit verwiesen wird.
-
-\subsubsection{Querverweise}
-\label{subsubsec:querverweise}
-Um auf andere Abbildungen, Tabellen, Formeln, Abschnitte oder Kapitel referenzieren zu können, müssen diesen mit einem eindeutigen Label versehen werden. Dafür dient der Befehl \textbackslash label\string{ID\string}. Ein Verweis im Fließtext kann nun mittels \textbackslash autoref\string{ID\string} oder \textbackslash ref\string{ID\string} erstellt werden. \autoref{fig:Institutslogo} zeigt das Institutslogo des elenia. Die Nummerierung wird immer automatisch angepasst. Außerdem erstellt \LaTeX{ }einen anklickbaren Link zum referenzierten Objekt.
-
-\subsection{Arbeiten mit Git}
-\label{subsec:git}
-Für die Arbeit mit \LaTeX{ }empfiehlt sich darüber hinaus die Verwendung von Git. 
-Das Git-Programm kann den aktuellen, lokal gespeicherten Stand online synchronisieren, sodass von mehreren Rechnern ohne das direkte Verschieben der Arbeit daran gearbeitet werden kann. Außerdem wird die lokale Speicherung durch die Online-Synchronisation (z.~B. am Ende eines Tages) abgesichert.
-
-\clearpage
+\newpage
+\subsection{Physikalische Grundlagen des Vakuumlichtbogens}
+\newpage
+\subsection{diffuser und kontrahierter Lichtbogen}
+\newpage
+\subsection{Axiale Magnetfelder (AMF)}
+\newpage
+\subsection{AMF-Kontakte: Aufbau und Funktionsweise}
+\newpage
+\subsection{Einfluss des axialen Magnetfeldes auf das Lichtbogenverhalten}
