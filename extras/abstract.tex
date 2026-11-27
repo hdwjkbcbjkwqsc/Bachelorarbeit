@@ -1,0 +1,70 @@
+%--------------------------------------------------------------------------------------
+%------------------------------ KURZFASSUNG / ABSTRACT --------------------------------
+%--------------------------------------------------------------------------------------
+
+%% This file contains the abstract for your thesis in both versions, german and english
+
+%The correct order will be set depending on the language you have choosen in the personal settings file.
+
+%% English abstact
+\def\varAbstractEnglish
+{
+At this point the abstract of the written elaboration appears. For more information on this, have a look at the elenia Leitfaden für studentische Arbeiten.
+
+The general opinion is that Word offers an easier introduction to writing the thesis, because it can usually be written without any previous knowledge about it. However, LaTeX allows great advantages in referencing figures, tables or chapters and offers the direct integration of pdf documents as well as more possibilities in the integration and creation of (vector) graphics. Moreover, it can be said that once LaTeX is up and running, it will cause few problems in the future, so this template is intended to provide a good basis for making the writing version as complaint-free as possible.
+
+Be told: With a good template, using LaTeX is easier than many fear, since most of the commands to be used are already demonstrated. However, especially when compiling a new template for the first time, errors may still occur. You should not be discouraged by this, but compile again or get to the bottom of the individual problems with web searches - most errors have already been solved on the web. Some of the warnings in the template disappear again when the examples and dummy texts from the document are replaced.
+
+Using this template, the most important commands for the use of figures, chapters, references or equations can be easily understood. For this purpose, the results in the generated pdf file can be compared with the instructions in the \LaTeX file. When opening the file \texttt{main.tex}, all other files can be accessed from there. First, the personal data (\textbf{language}, name, title of the thesis, date, etc.) should be entered in the file personal\_ settings.tex. Then the texts can be formulated in the individual chapters.
+}
+
+%% German abstract (only needed for german language
+\def\varAbstractGerman
+{
+An diese Stelle kommt die Kurzfassung der schriftlichen Ausarbeitung. Für weitere Informationen dazu sei auf den elenia Leitfaden für studentische Arbeiten verwiesen.
+
+Die allgemeine Meinung ist, dass Word einen leichteren Einstieg in das Schreiben der Thesis bietet, weil in der Regel ohne Vorkenntnisse drauf los geschrieben werden kann. Allerdings ermöglicht LaTeX große Vorteile bei der Referenzierung von Abbildungen, Tabellen oder Kapiteln und bietet die direkte Einbindung von pdf-Dokumenten sowie mehr Möglichkeiten bei der Einbindung und Erstellung von (Vektor-)Grafiken. Außerdem kann man sagen: Wenn LaTeX einmal läuft, wird es in der Zukunft wenige Probleme bereiten, sodass mit dieser Vorlage eine gute Grundlage dafür geschaffen werden soll, eine möglichst beschwerdefreie Gestaltung der Schriftfassung zu ermöglichen.
+
+Lasst euch gesagt sein: Bei guter Vorlage ist die Verwendung von LaTeX leichter als es viele befürchten, da die meisten der zu verwendenden Kommandos bereits vorgeführt werden. Insbesondere bei erster Kompilierung einer neuen Vorlage können jedoch noch Fehler (Error) auftreten. Davon sollte man sich nicht entmutigen lassen, sondern noch mal kompilieren oder den einzelnen Problemen mit Internetsuchen auf den Grund gehen - die meisten Fehler wurden bereits im Internet gelöst. Die in der Vorlage vorhandenen Warnung verschwinden zum Teil auch wieder, wenn die Beispiele und Blindtexte aus dem Dokument ersetzt werden.
+	
+Anhand der vorliegenden Vorlage können die wichtigsten Befehle für die Verwendung von Abbildungen, Kapiteln, Referenzen oder Gleichungen gut nachvollzogen werden. Dazu können die Ergebnisse im erzeugten pdf-File den Anweisungen im \LaTeX -File gegenübergestellt werden. Beim Öffnen der Datei \texttt{main.tex} kann von dort auf alle anderen Dateien zugegriffen werden. Zunächst sollten in der Datei personal\_ settings.tex die persönlichen Daten (\textbf{Sprache}, Name, Titel der Thesis, Datum, etc.) eintragen werden. Anschließend können in den einzelnen Kapiteln die Texte formuliert werden.
+}
+
+
+\phantomsection
+\vspace*{0.2cm}
+
+% Include abstracts depending on chosen language
+\ifthenelse{\equal{\varLanguage}{german}}
+	{	% In case of german language: both abstracts (first the german one)
+	\ihead{Kurzfassung}
+	\addcontentsline{toc}{section}{Kurzfassung}%
+	\begin{Large}
+		\textbf{Kurzfassung}
+	\end{Large}
+	\vspace{24pt}
+	\newline
+	\varAbstractGerman
+	
+	\newpage
+	\ihead{Abstract}	
+	\addcontentsline{toc}{section}{Abstract}%
+	\vspace*{0.2cm}
+	\begin{Large}
+		\textbf{Abstract}
+	\end{Large}
+	\vspace{24pt}
+	\newline
+	\varAbstractEnglish
+	}
+	{	% in case of english language: only english abstract
+	\ihead{Abstract}
+	\addcontentsline{toc}{section}{Abstract}%
+	\begin{Large}
+		\textbf{Abstract}
+	\end{Large}
+	\vspace{24pt}
+	\newline
+	\varAbstractEnglish
+	\cleardoublepage
+	}

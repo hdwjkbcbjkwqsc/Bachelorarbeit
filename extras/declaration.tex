@@ -1,0 +1,128 @@
+%--------------------------------------------------------------------------------------
+%---- EIDESSTATTLICHE VERSICHERUNG / STATUTORY DECLARATION IN LIEU OF AN OATH ---------
+%--------------------------------------------------------------------------------------
+
+\clearpage
+\vspace*{-1.1cm}
+\ifthenelse{\equal{\varLanguage}{german}}
+	{
+    \addsec{Eidesstattliche Erklärung}
+    	
+    {\large\textbf{\varGermanKind}}
+    \vspace{1em}
+    
+    \noindent\begin{tabular}{@{}p{3.2cm}p{\textwidth - 3.9cm}} 
+    von: 				    & \varAdress\ \varName\ \varSurname \\
+    Matrikelnummer: 		& \varMatNumber \\[1cm]
+    Titel:			     	& \varGermanTitle \\[1cm]
+    \end{tabular}
+    
+    Ich versichere durch meine Unterschrift, dass ich die vorliegende Arbeit selbstständig und ohne Benutzung anderer als der angegebenen Hilfsmittel angefertigt habe.
+    Alle Stellen, die wörtlich oder sinngemäß aus veröffentlichten oder unveröffentlichten Schrif\-ten entnommen sind, habe ich als solche kenntlich gemacht.
+    \vspace{\baselineskip}
+    
+    Die Arbeit oder Auszüge daraus haben noch nicht in gleicher oder ähnlicher Form dieser oder einer anderen Prüfungsbehörde vorgelegen.
+    \vspace{\baselineskip}
+
+    Bei der Erstellung dieser Arbeit wurden KI-gestützte Werkzeuge (Aufzählung siehe unten) verwendet. Inhalte, die vollständig durch solche Tools generiert wurden (z. B. Bilder oder Code), habe ich an der jeweiligen Stelle kenntlich gemacht. Mir ist bewusst, dass die Verantwortung für sämtliche Inhalte, unabhängig von der Nutzung solcher Werkzeuge, bei mir liegt. Gegenüber den Betreuenden, den Prü\-fern und beim Abschlussvortrag müssen alle Inhalte geeignet erläutert werden können.
+
+    Folgende Werkzeuge wurden verwendet:
+
+    \vspace{\baselineskip}
+    
+    \begin{tabularx}{\textwidth}{X|X}
+    \ifthenelse{
+        \equal{\varKIGeneral}{true}
+    }{\YesBox}{\NoBox} Keine 
+    & 
+    \ifthenelse{
+        \equal{\varKIDeepL}{true}
+    }{\YesBox}{\NoBox} DeepL 
+    \\
+    \hline
+    \ifthenelse{
+        \equal{\varKITUBS}{true}
+    }{\YesBox}{\NoBox} TUBS KI-Toolbox 
+    &
+    \ifthenelse{
+        \equal{\varKIGrammaly}{true}}{\YesBox
+    }{\NoBox} Grammarly
+    \\
+    \hline
+    \multicolumn{2}{l}{
+        \ifthenelse{\equal{\varKIOther}{true}}{\YesBox}{\NoBox} Weitere:
+        \varKIOtherList
+    }
+    \end{tabularx}
+    
+    \vspace{\baselineskip}
+    
+    Ich weiß, dass bei Abgabe einer falschen Versicherung die Prüfung als nicht bestanden zu gelten hat.
+    
+    \vspace{2cm}
+    \begin{tabular}[t]{@{}l @{\hspace{2cm}} l}
+        \underline{Braunschweig, \varDate}    & \underline{\hspace{6.5cm}} \\
+        Ort, Datum                                  & Unterschrift
+    \end{tabular}
+    }
+    {
+    \addsec{Statutory Declaration in Lieu of an Oath}
+	
+    {\large\textbf{\varEnglishKind}}
+    \vspace{1em}
+    
+    \noindent\begin{tabular}{@{}p{4.5cm}p{\textwidth - 5.5cm}} 
+    by: 				    & \varAdress\ \varName\ \varSurname \\
+    Matriculation Number: 	& \varMatNumber	\\[1cm]
+    Title:			     	& \varEnglishTitle \\[1cm]
+    \end{tabular}
+    
+    I hereby declare in lieu of an oath that I have completed the present thesis independently and without the use of other than the indicated resources. 
+    All passages taken either directly or indirectly from published or unpublished literature have been marked as such.
+    \vspace{\baselineskip}
+    
+    The thesis or excerpts thereof have not been submitted to any examination body in this, or similar, form.
+    \vspace{\baselineskip}
+
+    AI-supported tools (see list below) were used in the creation of this work. I have marked content that was generated entirely by such tools (e.g. images or code) at the respective location. I am aware that I am responsible for all content, regard-less of the use of such tools. I am able to explain all content appropriately to su-pervisors, examiners and during the final presentation.
+    
+    The following tools were used:
+    
+    \vspace{\baselineskip}
+    
+    \begin{tabularx}{\textwidth}{X|X}
+    \ifthenelse{
+        \equal{\varKIGeneral}{true}
+    }{\YesBox}{\NoBox} None 
+    & 
+    \ifthenelse{
+        \equal{\varKIDeepL}{true}
+    }{\YesBox}{\NoBox} DeepL 
+    \\
+    \hline
+    \ifthenelse{
+        \equal{\varKITUBS}{true}
+    }{\YesBox}{\NoBox} TUBS KI-Toolbox 
+    &
+    \ifthenelse{
+        \equal{\varKIGrammaly}{true}}{\YesBox
+    }{\NoBox} Grammarly
+    \\
+    \hline
+    \multicolumn{2}{l}{
+        \ifthenelse{\equal{\varKIOther}{true}}{\YesBox}{\NoBox} Others:
+        \varKIOtherList
+    }
+    \end{tabularx}
+    
+    \vspace{\baselineskip}
+    
+    I know that providing a false declaration will result in the examination failing.
+    
+    \vspace{\baselineskip}
+    \begin{tabular}[t]{@{}l @{\hspace{2cm}} l}
+        \underline{Braunschweig, \varDate}    & \underline{\hspace{6.5cm}} \\
+        City, Date                                  & Signature
+    \end{tabular}
+    }
+

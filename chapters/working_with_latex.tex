@@ -1,0 +1,197 @@
+%--------------------------------------------------------------------------------------
+%------------------------------- KAPITEL 1 / CHAPTER 1 --------------------------------
+%--------------------------------------------------------------------------------------
+
+\clearpage
+\vspace*{-1.1cm}
+\section{Arbeiten mit \LaTeX}
+\label{sec:working_with_latex}
+
+Im Folgenden werden einige Code-Beispiele für Abbildungen, Tabellen und Gleichungen sowie die Literaturverwaltung und Abkürzungen usw. geliefert, die so oder in angepasster Version verwendet werden können.
+
+\subsection{Verwendung der Bibliografie und Zitierweise}
+\label{subsec:biblio}
+Als Bibliografie wird BibLaTeX benutzt mit Backend `biber'. Um die Bibligraphy in Latex einzubinden, muss zunächst `biber' auch als Bibliography Tool eingestellt werden. 
+Für TeXstudio geht das über Options $\rightarrow$ Configure TeXstudio $\rightarrow$ Build $\rightarrow$ Default Bibliography Tool.
+Für TeXmaker geschieht das über Options $\rightarrow$ Configure TeXmaker $\rightarrow$ and selecting "biber \%" as the Bib(la)tex interpreter.
+If the simple assignment does not work you may want to try browsing to the "biber.exe".
+
+Für die Verwendung des elenia Zitationsstils im \LaTeX Dokument muss in Citavi vor dem Export noch der Zitationsstil zu den BibTex-Kurzbelegen hinzugefügt werden. Dazu wähle Extras $\rightarrow$ Optionen $\rightarrow$ Zitation $\rightarrow$ "LaTeX-Unterstützung einschalten". Anschließend "BibTeX-Keys anpassen", den Zitationsstil wie ganz normal für Citavi importieren, die Standard-Einstellung "Großbuchstaben" aktivieren und akzeptieren. Danach können die weiteren Einstellungen wie der Standard-Editor noch angepasst werden.
+
+Die Bibliografieeinträge müssen in die \texttt{bibliography.bib} eingetragen werden. Dies kann manuell (im Editor) oder über Software zur Literaturverwaltung geschehen (z.B. JabRef \url{http://www.jabref.org/} oder Citavi \url{https://wwww.citavi.com/de})\footnote{siehe dazu auch: Erläuterungen der Universitätsbibliothek zu Citavi \url{https://ub.tu-braunschweig.de/fuehrungen_kurse/citavi.php}}. Struktur und Aufbau der Bibliografieeinträge sind in der \texttt{biblatex}-Dokumentation beschrieben oder können aus den vorhandenen Beispielen übernommen werden (siehe auch Abb. \ref{bibliobspl}).
+
+Die gesamte Citavi-Literaturbibliothek kann in Citavi über Datei $\rightarrow$ Exportieren $\rightarrow$ Alle Titel in diesem Projekt $\rightarrow$ BibTeX erstellt werden. Es empfiehlt sich das URL-Package zu verwenden, da es auch von der \texttt{main.tex} initialisiert wird. Es können durchaus alle Titel exportiert werden; es erscheinen nur referenzierte Werke im Literaturverzeichnis. Die aus Citavi exportierte Datei ersetzt dann die \texttt{bibliography.bib} im Hauptordner.
+
+\begin{figure}[!htb]
+\begin{scriptsize}
+\begin{lstlisting}[frame=trBL, numbers=none, language=TeX]
+@book{GRA14,
+ author = {Graeber, Dietmar Richard},
+ year = {2014},
+ title = {Handel mit Strom aus erneuerbaren Energien},
+ publisher = {{Springer Fachmedien}},
+ doi = {\url{10.1007/978-3-658-05941-5}}
+}
+\end{lstlisting}
+\end{scriptsize}
+\caption{Beispielhafter Aufbau eines Bibliografieeintrags} 
+\label{bibliobspl}
+\end{figure}
+
+Das Beispiel aus Abbildung \ref{bibliobspl} kann über den Befehl \verb|\cite{GRA14}| zitiert werden und führt zu \cite{GRA14}. Das derzeitige Setup stellt nur Literatur im Verzeichnis dar, die auch im Dokument zitiert wird. Bevor die Quellenverweise aktiv werden, muss noch einmal \texttt{BibTeX} (hier: biber.exe) ausgeführt werden; bei TeXmaker standardmäßig durch Tastendruck F11. Weitere Beispiele: \cite{GRA14}, \cite{SYN16}
+
+
+\subsubsection{Ausschluss einzelner Felder bei Bibliografieeinträgen}
+\label{subsubsec:omitFields}
+Die Art und Weise von Bibliografieintragungen im Literaturverzeichnis können \textit{optional} entsprechend Beispiel \ref{omitFields} nach den Vorgaben des Betreuers angepasst werden. Die Ergänzung des Code-Snippets sollte in der \texttt{main.tex} im Bibliografiebereich eingefügt werden. Weitere oder andere Bibliografiefeldtypen (wie z.B. DOI, ISBN, usw.) können der BibLaTeX-Dokumentation\footnote{\url{http://mirrors.ctan.org/macros/latex/contrib/biblatex/doc/biblatex.pdf}} entnommen werden.
+
+\begin{figure}[!htb]
+\begin{scriptsize}
+\begin{lstlisting}[frame=trBL, numbers=none, language=TeX]
+\AtEveryBibitem{
+	\ifentrytype{article}{}{% Remove publisher and editor except for books
+		\clearfield{doi}
+		\clearfield{isbn}
+		\clearfield{url}
+	}
+}
+\end{lstlisting}
+\end{scriptsize}
+\caption{Beispielhaftes Code-Snippet zum Ausschluss von URL, DOI, ISBN bei Quellen außer \texttt{article}} 
+\label{omitFields}
+\end{figure}
+
+
+\clearpage
+\subsection{Verwendung des Abkürzungs- und Symbolverzeichnisses}
+\label{subsec:abkue}
+
+Als Abkürzungs- und Symbolverzeichnis wird das ACRO-Package verwendet. Wie zu jedem Package existiert auch hier eine umfangreiche Dokumentation\footnote{\url{https://ctan.org/pkg/acro?lang=en}}. Das Setup der Verzeichnisse erfolgt im Präambel-Dokument (\texttt{main.tex}). Die Abbildung \ref{abkuebspl} stellt jeweils ein Beispiel für einen Eintrag in die Verzeichnisse dar. Der Benutzung der Abkürzungen beziehungsweise Symbole erfolgt beispielsweise über \verb|\ac{PRL}| und führt in diesem Falle zu: \ac{PRL}. Die reine Verwendung der Langform kann mit \acl{PRL} erzwungen werden, die explizite Kurzform über \acs{PRL} und die erneute Vollform über \acf{PRL}. Die Verwendung dieser Abkürzungen erstellt dabei automatisch Verlinkungen zum Abkürzungsverzeichnis, wenn man auf die entsprechende Abkürzung im Text klickt.
+
+\begin{figure}[!htb]
+\begin{footnotesize}
+\begin{lstlisting}[frame=trBL, numbers=none, language=TeX]
+% class `abbrev': abbreviations: (Abkuerzungsverzeichnis)
+\DeclareAcronym{VNB}{
+  short = VNB ,
+  long  = Verteilnetzbetreiber ,
+  class = abbrev
+}
+
+% class `nomencl': nomenclature (Symbolverzeichnis)
+\DeclareAcronym{alpha}{
+  short = $\alpha$ ,
+  long  = Absorptionsgrad ,
+  sort  = a ,
+  class = nomencl
+}
+\end{lstlisting}
+\end{footnotesize}
+\caption{Beispielhafter Aufbau eines Eintrags in Abkürzungs- und Symbolverzeichnis} 
+\label{abkuebspl}
+\end{figure}
+
+
+\subsection{Bilder}
+\label{subsec:Bilder}
+Abbildungen sollten für eine optimale Darstellung nach Möglichkeit im Vektorformat (z.B. PDF oder EPS) eingefügt werden. Gerasterte Bilddaten wie \texttt{.jpg} oder \texttt{.png} sollten nach Möglichkeit eine Auflösung von 300dpi besitzen. \autoref{fig:Institutslogo} zeigt das Logo das elenia.
+\begin{figure}[H]
+	\centering % Position the figure in the center of the page
+	\includegraphics[width=0.4\textwidth]{figures/elenia_logo.pdf}
+	\vspace*{-2pt}
+	% "Logo" steht dann im Abbildungsverzeichnis, "Das Institutslogo des elenia" unter dem Bild
+	\caption[Logo]{Das Institutslogo des elenia (Hinweis: Wenn der Abbildungstitel lang genug ist, dass er über eine komplette Zeile geht, dann ist er auch nicht mehr zentriert sondern passend links ausgerichtet)}
+	\label{fig:Institutslogo}
+\end{figure}
+
+Man kann auch mehrere Bilder in eine Grafik packen - z.~B. per Minipage. Dazu als Beispiel Abbildung \ref{fig:results_TSO_BKRZ1314}.
+\begin{figure}[!htb]
+	\centering % Position the figure in the center of the page
+	\begin{minipage}[b]{.5\linewidth}
+		\centering\includegraphics[width = .95\linewidth]{figures/32_2013-cum_BK_RZ.pdf}
+		\subcaption{Ergebnisse für den BK aus RZ-Salden (2013)}\label{fig:results_TSO_BKRZ13}
+	\end{minipage}%
+	\begin{minipage}[b]{.5\linewidth}
+		\centering\includegraphics[width = .95\linewidth]{figures/33_2014-cum_BK_RZ.pdf}
+		\subcaption{Ergebnisse für den BK aus RZ-Salden (2014)}\label{fig:results_TSO_BKRZ14}
+	\end{minipage}
+	\vspace*{-4pt}
+	\caption[Reduzierung der BK-Abweichungen in Abhängigkeit des Bilanzkreises]{Ergebnisse zur Reduzierung der Bilanzkreisabweichungen in Abhängigkeit des Bilanzkreises; kumulierte BK-Abweichungen in \% Prozent der \textit{ex-ante} Abweichungen (2013-2014)}
+	\label{fig:results_TSO_BKRZ1314}
+\end{figure}
+
+Eine andere Art, mehrere Bilder in eine Abbildung zu packen, bietet Subfigure. Dazu als Beispiel \autoref{fig:PrognoseWindPV}. Wenn die Bilder nebeneinander dargestellt werden sollen, müsste die Breite der Subfigures auf unter \verb|0.5\textwidth| geändert werden.
+\begin{figure}[!ht]
+  \centering
+  \begin{subfigure}[c]{0.95\textwidth}
+  	\centering
+    \includegraphics[width=\textwidth]{figures/13_PV_ProgIst.pdf}
+    \vspace*{-20pt}
+    \caption{Prognose und tatsächlicher Verlauf der PV-Einspeisung}\label{subfig:ProgIstPV}
+  \end{subfigure}
+  %
+  \begin{subfigure}[c]{0.95\textwidth}
+    \vspace{7pt}
+    \includegraphics[width=\textwidth, origin=c]{figures/14_Wind_ProgIst_AMP.pdf}
+    \vspace*{-20pt}
+    \caption{Prognose und tatsächlicher Verlauf der Wind-Einspeisung}\label{subfig:ProgIstWind}
+  \end{subfigure}
+  \vspace*{10pt}
+  \caption{Prognose, Verlauf  und resultierende Abweichungen der Wind- und PV-Einspeisung in der Regelzone Amprion zur Bildung von künstlichen Bilanzkreisabweichungen (Auszug)}
+  \label{fig:PrognoseWindPV}
+\end{figure}
+\newline
+Wenn ich dazu jetzt etwas sagen möchte, dann benutze ich Abbildung \ref{subfig:ProgIstPV} bzw. Abb. \ref{subfig:ProgIstWind}.\newline Das Gleiche wie zu Subfigure lässt sich auch für Subtable sagen - siehe im folgenden Abschnitt.
+
+
+\clearpage
+\subsection{Tabellen}
+Für Tabellen kann das Excel-AddIn \textit{excel2latex}  hilfreich sein\footnote{\url{https://ctan.org/pkg/excel2latex?lang=en}}. 
+Ein weiteres sehr gutes Tool ist der \textit{Table-Generator}, bei dem man online Tabelle konfigurieren kann und den zugehörigen \LaTeX \ Code ausgegeben bekommt\footnote{\url{https://www.tablesgenerator.com/}}.
+In \autoref{tab:gen} ist die Bruttostromerzeugung in Deutschland für 2019 bis 2024 nach \cite{destatis:bruttostromerzeugung} eingetragen.
+
+\begin{table}[!htb]
+  \centering
+  \caption[Bruttostromerzeugung in Deutschland]{Bruttostromerzeugung in Deutschland für 2019 bis 2024 nach \cite{destatis:bruttostromerzeugung}}
+    % \resizebox{\textwidth}{!}{
+    \begin{tabular}{rcccccc}
+    \toprule
+    Energieträger & 2019 & 2020 & 2021 & 2022 & 2023 & 2024
+    \\
+    & in TWh & in TWh & in TWh & in TWh & in TWh & in TWh
+    \\
+    \midrule
+    Insgesamt & 608,2 & 574,7& 587,1 & 577,9 & 511,3 & 501,2
+    \\
+    Braunkohle & 114,0 & 91,7 & 110,1 & 116,2 & 86,3 & 79,1
+    \\
+    Steinkohle & 57,5 & 42,8 & 54,6 & 63,7 & 38,5 & 28,1
+    \\
+    Kernenergie & 75,1 & 64,4 & 69,1 & 34,7 & 7,2 & 0,0
+    \\
+    Erdgas & 89,9 & 94,7 & 90,3 & 79,0 & 76,7 & 80,3
+    \\
+    Mineralölprodukte & 4,8 & 4,7 & 4,6 & 5,7 & 4,9 & 5,0
+    \\
+    Erneuerbare Energieträger & 241,6 & 251,5 & 233,9 & 254,7 & 275,1 & 284,9
+    \\
+    Übrige Energieträger & 25,4 & 24,8 & 24,5 & 23,8 & 23,8 & 23,7
+    \\
+    \bottomrule
+    \end{tabular}
+    % }
+  \label{tab:gen}
+\end{table}
+
+
+
+
+\subsection{Formeln}
+\label{subsec:Formeln}
+
+Beispiel für eine Formel ist \autoref{eq:Beispiel Formel} bzw. Formel~\ref{eq:Beispiel Formel}:
+
+\begin{equation}\label{eq:Beispiel Formel}
+	L_\mathrm{\lambda SK} = \int_{\lambda_2}^{\lambda_1} \frac{c_\mathrm{1}}{\pi \cdot \Omega_\mathrm{0} \cdot \lambda^5 \cdot \left(\text{e}^\frac{c_\mathrm{2}}{\lambda T} - 1\right)} \text{d}\lambda = \int_{\lambda_2}^{\lambda_1} \frac{L_\mathrm{\lambda K}}{\epsilon (T, \lambda, \varphi) \cdot \tau} \text{d}\lambda\;.
+	\end{equation}
+Die Norm~DIN~1338 definiert die korrekte Schreibweise von Formeln\footnote{\url{https://www.dinmedia.de/de/norm/din-1338/137504292}}.

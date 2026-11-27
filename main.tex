@@ -1,0 +1,102 @@
+% Vorlage Studentische Arbeit / Template for student thesis 
+% elenia TU Braunschweig 
+% Stand / status : 11.2025
+
+%--------------------------------------------------------------------------------------
+%--- HAUPT-DATEI - ZUSAMMENFÜHREN ALLER TEILDATEIEN / MAIN FILE - MERGING ALL FILES ---
+%--------------------------------------------------------------------------------------
+
+\input{extras/personal_settings} % Script for customizing the template with your personal settings
+\input{extras/header} % Header, containing necessary declarations for writing and compiling the scripts
+
+\begin{document}
+
+
+\pagenumbering{Roman}
+\setcounter{page}{1}
+\input{extras/titlepage}
+
+%-------------------- Task Statement (Placeholder) --------------------
+
+% \clearpage
+\includepdf[pages={1,2}]{extras/Aufgabenstellung.pdf} 
+
+\ihead{\varTask}  % add header line
+\addcontentsline{toc}{section}{\varTask}  % add element to list of contents
+\varTaskPlaceholder  % insert element
+\varTaskPlaceholder  % insert element
+
+%-------------------- Declaration (Eidesstattliche Versicherung) --------------------
+\input{extras/declaration}
+\ihead{\varDeclaration}
+
+%-------------------- Abstract --------------------
+\newpage
+\input{extras/abstract}
+
+%-------------------- List of Abbrevations --------------------
+\newpage
+\vspace*{-1.1cm}
+\ihead{\varAbbrev}
+\addcontentsline{toc}{section}{\varAbbrev}
+\printacronyms[display=all, exclude=nomencl, name=\varAbbrev]
+
+%-------------------- List of Symbols --------------------
+\newpage
+\vspace*{-1.1cm}
+\ihead{\varSymb}
+\addcontentsline{toc}{section}{\varSymb}
+\printacronyms[display=all, include=nomencl, name=\varSymb]
+
+%-------------------- List of Figures --------------------
+\newpage
+\vspace*{-1.1cm}
+\ihead{\varFigures}
+\addcontentsline{toc}{section}{\varFigures} 	% Show List of Figures in Contents
+% \def\@tocrmarg{2.55em plus 3em}
+\listoffigures
+
+%-------------------- List of Tables --------------------
+\newpage
+\vspace*{-1.1cm}
+\ihead{\varTables}
+\addcontentsline{toc}{section}{\varTables} 	% Show List of Tables in Contents
+\listoftables
+
+%-------------------- Content Overview --------------------
+\newpage
+\vspace*{-1.1cm}
+\ihead{\varContent}
+\phantomsection
+\addcontentsline{toc}{section}{\varContent} 	% List Contents in Contents
+\tableofcontents
+
+%-------------------- Settings for upcoming content sections (Chapters) --------------------
+\newpage
+\pagenumbering{arabic}
+\setcounter{page}{1}
+\ihead{\headmark}
+
+%--------------------------------------------------------------------------------------
+%--------------------------------------------------------------------------------------
+% Right here the different chapters are integrated. This has to be adapted to your own implementation of the chapters
+\include{chapters/introduction}
+\include{chapters/structure_and_latex}
+\include{chapters/working_with_latex}
+\include{chapters/another_chapter}
+%--------------------------------------------------------------------------------------
+%--------------------------------------------------------------------------------------
+
+
+%-------------------- Integration of bibliography --------------------
+\clearpage
+\vspace*{-1.1cm}
+\setlength\bibitemsep{1.5\itemsep}
+\printbibliography[heading=bibintoc, title=\varLiterature]
+
+%-------------------- Integration of attachment --------------------
+\clearpage
+\vspace*{-1.1cm}
+\input{extras/attachment}
+
+\end{document}

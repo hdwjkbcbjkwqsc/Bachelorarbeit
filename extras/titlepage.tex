@@ -1,0 +1,90 @@
+%----------------------------------------------------------------------
+%--------------------- TITELSEITE / TITLE PAGE ------------------------
+%----------------------------------------------------------------------
+
+\begin{titlepage}
+\newgeometry{left=20mm, right=20mm, top=20mm, bottom=20mm}
+\thispagestyle{empty}
+\phantomsection
+
+\begin{center}
+
+
+\vspace*{-2.5cm}		
+
+\begin{center}
+  \makebox[\textwidth]{\includegraphics[width=\paperwidth]{figures/title/logos_deckblatt.pdf}}
+\end{center}
+	
+\vspace*{3cm}
+
+
+\begin{Huge}
+	\ifthenelse{\equal{\varLanguage}{german}}
+		{\varGermanKindTitlepage}{\varEnglishKindTitlepage}
+\end{Huge}
+
+\vspace*{1cm}
+
+\begin{Huge}
+{
+	\setstretch{1.0}
+	\ifthenelse{\equal{\varLanguage}{german}}
+		{\color{blau}\textbf{\varGermanTitleTitlepage}}
+		{\color{blau}\textbf{\varEnglishTitleTitlepage}}
+	\par
+}
+\end{Huge}
+
+\vspace*{1.5cm}
+
+\begin{Large}
+\ifthenelse{\equal{\varLanguage}{german}}
+	{\textbf{vorgelegt von:} \\}
+	{\textbf{submitted by:} \\}
+\vspace*{6pt}
+\textbf{\varName\ \varSurname}\ifthenelse{\equal{\varTitle}{}}{}{\textbf{, \varTitle}}
+\end{Large}
+
+%Bei Bedarf Bild für das Deckblatt:
+%\vspace*{0.5cm}
+%\includegraphics[width=.4\textwidth]{figures/title/titelbild.png}
+\vspace*{3.5cm}
+
+\vfill
+\begin{normalsize}
+\ifthenelse{\equal{\varLanguage}{german}}
+	{\begin{tabular}{p{4cm}p{10cm}}
+		Matrikelnummer: 			& \varMatNumber 			\\
+		Studiengang:				& \varFieldofStudy		\\ 
+		Fachsemester:		    & \varSemesterofStudy	\\
+		Betreuer:in: 			& \varFirstSupervisor	\\
+			\ifthenelse{\equal{\varSecondSupervisor}{}}{}{& \varSecondSupervisor\\}
+		1. Prüfer:in:			& \varExaminant			\\
+		2. Prüfer:in:			& \varSecondExaminant
+	\end{tabular}
+	}
+	{\begin{tabular}{p{4cm}p{10cm}}
+		Matr. No.:	& \varMatNumber			\\ % used to be Matriculation number:
+		Field of Study:			& \varFieldofStudy		\\
+		Semester of Study:		& \varSemesterofStudy	\\
+		Supervisor: 				& \varFirstSupervisor	\\
+			\ifthenelse{\equal{\varSecondSupervisor}{}}{}{& \varSecondSupervisor\\}
+		1st Examiner: 			& \varExaminant			\\
+		2nd Examiner: 			& \varSecondExaminant
+		\end{tabular}
+	}
+\end{normalsize}
+
+\vspace*{2.5cm}
+
+\begin{large}
+\textbf{Braunschweig, \varDate}
+\end{large}
+
+
+\clearpage
+
+\end{center}
+\restoregeometry %Wiederherstellen der ursprünglichen Seitenränder
+\end{titlepage}
