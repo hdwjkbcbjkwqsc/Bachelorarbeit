@@ -19,6 +19,37 @@
 
 \refsection{0}
   \datalist[entry]{anyt/global//global/global/global}
+    \entry{8928778}{inproceedings}{}{}
+      \name{author}{1}{}{%
+        {{hash=6c1fd14cd758e38cc3be0808874f01c6}{%
+           family={Falkingham},
+           familyi={F\bibinitperiod},
+           given={Leslie\bibnamedelima T.},
+           giveni={L\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+      }
+      \strng{namehash}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{fullhash}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{fullhashraw}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{bibnamehash}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{authorbibnamehash}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{authornamehash}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{authorfullhash}{6c1fd14cd758e38cc3be0808874f01c6}
+      \strng{authorfullhashraw}{6c1fd14cd758e38cc3be0808874f01c6}
+      \field{labelalpha}{FAL19}
+      \field{sortinit}{F}
+      \field{sortinithash}{2638baaa20439f1b5a8f80c6c08a13b4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2019 5th International Conference on Electric Power Equipment - Switching Technology (ICEPE-ST)}
+      \field{title}{Vacuum Switchgear; Past, Present, and Future}
+      \field{year}{2019}
+      \field{pages}{788\bibrangedash 793}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/ICEPE-ST.2019.8928778
+      \endverb
+      \keyw{Vacuum technology;Vacuum arcs;Interrupters;Circuit breakers;Maintenance engineering;Switches}
+    \endentry
     \entry{FlosdorffHilgarth2005_Energieverteilung}{book}{}{}
       \name{author}{2}{}{%
         {{hash=9b8790362fe676807fc315060e218f7a}{%
@@ -56,6 +87,39 @@
       \field{series}{Leitfaden der Elektrotechnik}
       \field{title}{Elektrische Energieverteilung}
       \field{year}{2005}
+    \endentry
+    \entry{4316247}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=a8fab9c27cccb2a12dd469349b29f588}{%
+           family={Kimblin},
+           familyi={K\bibinitperiod},
+           given={C.\bibnamedelimi W.},
+           giveni={C\bibinitperiod\bibinitdelim W\bibinitperiod}}}%
+      }
+      \strng{namehash}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{fullhash}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{fullhashraw}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{bibnamehash}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{authorbibnamehash}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{authornamehash}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{authorfullhash}{a8fab9c27cccb2a12dd469349b29f588}
+      \strng{authorfullhashraw}{a8fab9c27cccb2a12dd469349b29f588}
+      \field{labelalpha}{KIM83}
+      \field{sortinit}{K}
+      \field{sortinithash}{c02bf6bff1c488450c352b40f5d853ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Plasma Science}
+      \field{number}{3}
+      \field{title}{Arcing and Interruption Phenomena in AC Vacuum Switchgear and in DC Switches Subjected to Magnetic Fields}
+      \field{volume}{11}
+      \field{year}{1983}
+      \field{pages}{173\bibrangedash 181}
+      \range{pages}{9}
+      \verb{doi}
+      \verb 10.1109/TPS.1983.4316247
+      \endverb
+      \keyw{Vacuum arcs;Switchgear;Switches;Magnetic switching;Magnetic fields;Interrupters;Vacuum technology;Electrodes;Magnetic circuits;Contactors}
     \endentry
   \enddatalist
   \missing{GRA14}

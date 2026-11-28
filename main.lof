@@ -1,10 +1,13 @@
 \acswitchoff 
 \babel@toc {ngerman}{}\relax 
-\contentsline {figure}{\numberline {Abbildung 3.1}{\ignorespaces Beispielhafter Aufbau eines Bibliografieeintrags}}{8}{figure.caption.5}%
-\contentsline {figure}{\numberline {Abbildung 3.2}{\ignorespaces Beispielhaftes Code-Snippet zum Ausschluss von URL, DOI, ISBN bei Quellen außer \texttt {article}}}{9}{figure.caption.6}%
-\contentsline {figure}{\numberline {Abbildung 3.3}{\ignorespaces Beispielhafter Aufbau eines Eintrags in Abkürzungs- und Symbolverzeichnis}}{10}{figure.caption.7}%
-\contentsline {figure}{\numberline {Abbildung 3.4}{\ignorespaces Logo}}{10}{figure.caption.8}%
-\contentsline {figure}{\numberline {Abbildung 3.5}{\ignorespaces Reduzierung der BK-Abweichungen in Abhängigkeit des Bilanzkreises}}{11}{figure.caption.9}%
-\contentsline {figure}{\numberline {Abbildung 3.6}{\ignorespaces Prognose, Verlauf und resultierende Abweichungen der Wind- und PV-Einspeisung in der Regelzone Amprion zur Bildung von künstlichen Bilanzkreisabweichungen (Auszug)}}{12}{figure.caption.10}%
-\contentsline {figure}{\numberline {Abbildung A.1}{\ignorespaces Logo}}{i}{figure.caption.13}%
+\contentsline {figure}{\numberline {Abbildung 2.1}{\ignorespaces Querschnitt eines Vakuumleistungsschalters (Quelle: \blx@tocontentsinit {0}\cite [S:174]{4316247})}}{2}{figure.caption.5}%
+\contentsline {figure}{\numberline {Abbildung 2.2}{\ignorespaces Aufbau von AMF-Kontakten (Quelle: \blx@tocontentsinit {0}\cite [S:790]{8928778})}}{3}{figure.caption.6}%
+\contentsline {figure}{\numberline {Abbildung 2.3}{\ignorespaces Aufbau von TMF-Kontakten (Quelle: \blx@tocontentsinit {0}\cite [S:789]{8928778})}}{3}{figure.caption.7}%
+\contentsline {figure}{\numberline {Abbildung 3.1}{\ignorespaces Beispielhafter Aufbau eines Bibliografieeintrags}}{9}{figure.caption.8}%
+\contentsline {figure}{\numberline {Abbildung 3.2}{\ignorespaces Beispielhaftes Code-Snippet zum Ausschluss von URL, DOI, ISBN bei Quellen außer \texttt {article}}}{10}{figure.caption.9}%
+\contentsline {figure}{\numberline {Abbildung 3.3}{\ignorespaces Beispielhafter Aufbau eines Eintrags in Abkürzungs- und Symbolverzeichnis}}{11}{figure.caption.10}%
+\contentsline {figure}{\numberline {Abbildung 3.4}{\ignorespaces Logo}}{11}{figure.caption.11}%
+\contentsline {figure}{\numberline {Abbildung 3.5}{\ignorespaces Reduzierung der BK-Abweichungen in Abhängigkeit des Bilanzkreises}}{12}{figure.caption.12}%
+\contentsline {figure}{\numberline {Abbildung 3.6}{\ignorespaces Prognose, Verlauf und resultierende Abweichungen der Wind- und PV-Einspeisung in der Regelzone Amprion zur Bildung von künstlichen Bilanzkreisabweichungen (Auszug)}}{13}{figure.caption.13}%
+\contentsline {figure}{\numberline {Abbildung A.1}{\ignorespaces Logo}}{i}{figure.caption.16}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

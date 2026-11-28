@@ -6,9 +6,34 @@
 \vspace*{-1.1cm}
 \section{Grundlagen}
 \subsection{Vakuumleistungsschalter}
-Leistungsschalter sind elektrische Schaltgeräte, die dazu dienen, Stromkreise sowohl unter normalen Betriebsbedingungen als auch unter Fehlerbedingungen (z.B. Kurzschluss) zu schalten \cite{FlosdorffHilgarth2005_Energieverteilung}. Somit erfüllen Leistungsschalter eine wichtige Aufgabe, um nachgeschaltete elektrische Anlagen (z.B. Transformatoren in Schaltanlagen) vor Schäden zu schützen. 
-Eine Bauart dieser Schaltgeräte stellen Vakuumleistungsschalter dar, bei denen die Unterbrechung des Stromflusses in einer Vakuumschaltröhre erfolgt. Neben Vakuumleistungsschaltern gibt es noch weitere Möglichkeiten, Leistungsschalter zu realisieren, beispielsweise $\text{SF}_6$-isolierte Schalter, die anstelle des Vakuums das Gas SF6 (Schwefelhexafluorid) nutzen, um die Schaltkontakte im geöffneten Zustand voneinander zu isolieren. Aufgrund der physikalischen Eigenschaften des Vakuums, die in den folgenden Unterkapiteln genauer erklärt werden, lassen sich Vakuumleistungsschalter kompakt entwerfen. Außerdem ist der Wartungsaufwand im Gegensatz zu anderen 
+Leistungsschalter sind elektrische Schaltgeräte, die zum Schalten von Stromkreisen sowohl unter normalen Betriebsbedingungen als auch unter Fehlerbedingungen, beispielsweise bei Kurzschlüssen, eingesetzt werden \cite[~S:248]{FlosdorffHilgarth2005_Energieverteilung}. Sie tragen damit wesentlich zum Schutz nachgeschalteter Betriebsmittel, beispielsweise Transformatoren, vor den Auswirkungen elektrischer Fehler bei. Eine Bauart dieser Schaltgeräte stellen Vakuumleistungsschalter dar, bei denen die Unterbrechung des Stromflusses in einer Vakuumschaltröhre erfolgt. Neben Vakuumleistungsschaltern existieren weitere Bauarten, beispielsweise SF6-Leistungsschalter. Bei diesen wird Schwefelhexafluorid ($\text{SF}_6$) als Isolier- und Lichtbogenlöschmedium eingesetzt.
 
+Die besonderen physikalischen Eigenschaften des Vakuums ermöglichen eine kompakte Bauweise von Vakuumleistungsschaltern. Die erreichbare Spannungsfestigkeit steigt jedoch nicht proportional mit dem Kontaktabstand an, wodurch der Einsatz dieser Schalter bei höheren Spannungsebenen erschwert wird. Durch die Reihenschaltung mehrerer Schaltstrecken lassen sich zwar höhere Spannungen beherrschen, dies führt jedoch zu einem erhöhten konstruktiven Aufwand und steigenden Kosten. Aufgrund des hohen Treibhauspotenzials von $\text{SF}_6$ gewinnt die Vakuumtechnologie dennoch zunehmend auch für Anwendungen im Hochspannungsbereich an Bedeutung.
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=0.2\textwidth]{C:/Users/burgd/OneDrive/Bilder/Vakuumleistungsschalter_Aufbau.png}
+	\caption{Querschnitt eines Vakuumleistungsschalters 
+	(Quelle: \cite[S:174]{4316247})}
+	\label{Aufbau eines Vakuumleistungsschalters}
+\end{figure} 
+
+Abbildung \ref{Aufbau eines Vakuumleistungsschalters} zeigt den schematischen Aufbau eines Vakuumleistungsschalters. Die wesentlichen Bestandteile sind ein elektrisch nichtleitendes Gehäuse, ein feststehender und ein beweglicher Schaltkontakt, ein Faltenbalg sowie Metalldampfschirme. Der Faltenbalg ermöglicht die Bewegung des beweglichen Schaltkontakts und gewährleistet gleichzeitig die gasdichte Abdichtung der Vakuumschaltröhre gegenüber der Umgebung. Beim Öffnen der Schaltkontakte entsteht Metalldampf, dessen Kondensation auf der isolierenden Gehäuseoberfläche durch die Metalldampfschirme verhindert wird. Andernfalls könnten leitfähige Ablagerungen die elektrische Isolationsfähigkeit des Gehäuses beeinträchtigen.
+
+Beim Öffnen der Schaltkontakte entsteht zwischen diesen ein Lichtbogen. Bei hohen Strömen kann es zur Einschnürung des Lichtbogens kommen, wodurch sich die thermische Belastung auf einen begrenzten Bereich der Kontaktoberflächen konzentriert. Durch eine gezielte Gestaltung der Kontaktgeometrie wird die Stromführung innerhalb der Kontakte beeinflusst, sodass sich beim Stromfluss ein axiales oder transversales Magnetfeld ausbildet. Ein axiales Magnetfeld verläuft parallel zur Lichtbogenachse und wirkt einer Einschnürung des Lichtbogens entgegen. Ein transversales Magnetfeld steht hingegen senkrecht zur Lichtbogenachse und bewirkt eine Bewegung des Lichtbogens über die Kontaktoberflächen. Der Aufbau dieser Kontaktgeometrien ist in den Abbildungen \ref{AMF-Kontakt} und \ref{TMF-Kontakt} dargestellt \cite{8928778}.
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=0.2\textwidth]{C:/Users/burgd/OneDrive/Bilder/AMF_Kontakt.png}
+	\caption{Aufbau von AMF-Kontakten
+		(Quelle: \cite[S:790]{8928778})}
+	\label{AMF-Kontakt}
+\end{figure}
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=0.2\textwidth]{C:/Users/burgd/OneDrive/Bilder/TMF-Kontakt.png}
+	\caption{Aufbau von TMF-Kontakten 
+		(Quelle: \cite[S:789]{8928778})}
+	\label{TMF-Kontakt}
+\end{figure}
 \newpage
 \subsection{Physikalische Grundlagen des Vakuumlichtbogens}
 \newpage

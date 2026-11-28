@@ -15,20 +15,20 @@
 \contentsline {subsection}{\numberline {1.3}Aufbau der Arbeit}{1}{subsection.1.3}%
 \contentsline {section}{\numberline {2}Grundlagen}{2}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Vakuumleistungsschalter}{2}{subsection.2.1}%
-\contentsline {subsection}{\numberline {2.2}Physikalische Grundlagen des Vakuumlichtbogens}{3}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}diffuser und kontrahierter Lichtbogen}{4}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Axiale Magnetfelder (AMF)}{5}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}AMF-Kontakte: Aufbau und Funktionsweise}{6}{subsection.2.5}%
-\contentsline {subsection}{\numberline {2.6}Einfluss des axialen Magnetfeldes auf das Lichtbogenverhalten}{7}{subsection.2.6}%
-\contentsline {section}{\numberline {3}Arbeiten mit \LaTeX }{8}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Verwendung der Bibliografie und Zitierweise}{8}{subsection.3.1}%
-\contentsline {subsubsection}{\numberline {3.1.1}Ausschluss einzelner Felder bei Bibliografieeinträgen}{9}{subsubsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.2}Verwendung des Abkürzungs- und Symbolverzeichnisses}{10}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Bilder}{10}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Tabellen}{13}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Formeln}{13}{subsection.3.5}%
-\contentsline {section}{\numberline {4}Ein weiteres Kapitel, another chapter}{14}{section.4}%
-\contentsline {section}{\nonumberline Literaturverzeichnis}{15}{section*.12}%
+\contentsline {subsection}{\numberline {2.2}Physikalische Grundlagen des Vakuumlichtbogens}{4}{subsection.2.2}%
+\contentsline {subsection}{\numberline {2.3}diffuser und kontrahierter Lichtbogen}{5}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Axiale Magnetfelder (AMF)}{6}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}AMF-Kontakte: Aufbau und Funktionsweise}{7}{subsection.2.5}%
+\contentsline {subsection}{\numberline {2.6}Einfluss des axialen Magnetfeldes auf das Lichtbogenverhalten}{8}{subsection.2.6}%
+\contentsline {section}{\numberline {3}Arbeiten mit \LaTeX }{9}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Verwendung der Bibliografie und Zitierweise}{9}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Ausschluss einzelner Felder bei Bibliografieeinträgen}{10}{subsubsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.2}Verwendung des Abkürzungs- und Symbolverzeichnisses}{11}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Bilder}{11}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Tabellen}{14}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Formeln}{14}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Ein weiteres Kapitel, another chapter}{15}{section.4}%
+\contentsline {section}{\nonumberline Literaturverzeichnis}{16}{section*.15}%
 \contentsline {section}{\numberline {A}Anhang}{i}{appendix.A}%
 \contentsline {subsection}{\numberline {A.1}Unterkapitel}{i}{subsection.A.1}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 
