@@ -121,6 +121,37 @@
       \endverb
       \keyw{Vacuum arcs;Switchgear;Switches;Magnetic switching;Magnetic fields;Interrupters;Vacuum technology;Electrodes;Magnetic circuits;Contactors}
     \endentry
+    \entry{Slade2008VacuumInterrupter}{book}{}{}
+      \name{author}{1}{}{%
+        {{hash=190264b5a4397aed28018e0b770dcdea}{%
+           family={Slade},
+           familyi={S\bibinitperiod},
+           given={Paul\bibnamedelima G.},
+           giveni={P\bibinitperiod\bibinitdelim G\bibinitperiod}}}%
+      }
+      \list{publisher}{1}{%
+        {CRC Press}%
+      }
+      \strng{namehash}{190264b5a4397aed28018e0b770dcdea}
+      \strng{fullhash}{190264b5a4397aed28018e0b770dcdea}
+      \strng{fullhashraw}{190264b5a4397aed28018e0b770dcdea}
+      \strng{bibnamehash}{190264b5a4397aed28018e0b770dcdea}
+      \strng{authorbibnamehash}{190264b5a4397aed28018e0b770dcdea}
+      \strng{authornamehash}{190264b5a4397aed28018e0b770dcdea}
+      \strng{authorfullhash}{190264b5a4397aed28018e0b770dcdea}
+      \strng{authorfullhashraw}{190264b5a4397aed28018e0b770dcdea}
+      \field{labelalpha}{SLA08}
+      \field{sortinit}{S}
+      \field{sortinithash}{b164b07b29984b41daf1e85279fbc5ab}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{isbn}{9780849390913}
+      \field{title}{The Vacuum Interrupter: Theory, Design, and Application}
+      \field{year}{2008}
+      \verb{doi}
+      \verb 10.1201/9781315221618
+      \endverb
+    \endentry
   \enddatalist
   \missing{GRA14}
   \missing{SYN16}
