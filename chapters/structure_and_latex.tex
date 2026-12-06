@@ -47,6 +47,37 @@ Zur Aufrechterhaltung des Plasmakanals müssen kontinuierlich Elektronen und Met
 Bei bereits geöffneten Kontakten kann ein Metalldampfbogen entstehen, wenn die anliegende Spannung ausreichend hoch ist. Durch Feldemission treten Elektronen aus der Kathode aus und werden zur Anode beschleunigt. Beim Auftreffen können sie Mikropartikel aus der Anodenoberfläche lösen und erhitzen, sodass diese verdampfen. Der entstehende Metalldampf wird durch weitere Elektronenstösse ionisiert. Die positiven Ionen werden zur Kathode beschleunigt und erwärmen diese durch ihren Aufprall. Dadurch wird die Elektronenemission verstärkt und weiterer Metalldampf freigesetzt. So bildet sich ein leitfähiger Metalldampfkanal zwischen den geöffneten Kontakten.\cite[S:75]{Slade2008VacuumInterrupter}
 \newpage 
 \subsection{diffuser und kontrahierter Metalldampfbogen}
+Die Ausbildung des Metalldampfbogens hängt ma\ss geblich von der Höhe des flie\ss enden Stroms sowie dem Abstand zwischen den Kontakten ab. Diese beiden Grö\ss en beeinflussen die räumliche Ausdehnung und die Erscheinungsform des entstehenden Metalldampfbogens.
+
+Nach dem Zerrei\ss en der Schmelzbrücke bildet sich zunächst im Bereich der ursprünglichen Schmelzbrücke ein dichter Metalldampfbogen aus (Bridge Column Arc). Im weiteren Verlauf der Metalldampfbogenentwicklung hängt die Ausbildung der Plasmasäule insbesondere von der Stromhöhe und dem Kontaktabstand ab.
+
+Dabei lassen sich grundsätzlich zwei charakteristische Erscheinungsformen unterscheiden. Bei vergleichsweise hohen Strömen bildet sich ein kontrahierter Metalldampfbogen aus, bei dem sich das Plasma auf einen relativ kleinen Bereich zwischen den Kontakten konzentriert. Bei niedrigen Strömen bleibt der Lichtbogen hingegen diffus und weist eine deutlich grö\ss ere räumliche Ausdehnung auf. Die Unterscheidung zwischen einem diffusen und einem kontrahierten Lichtbogen stellt eine wesentliche Einteilung der verschiedenen Betriebsformen von Vakuumlichtbögen dar.
+
+Neben den bereits beschriebenen Erscheinungsformen können sich bei grö\ss eren Kontaktabständen weitere Formen des Metalldampfbogens ausbilden. Eine davon ist der Plasma-Jet-Säulenlichtbogen (Plasma Jet Column), der dem kontrahierten Lichtbogen ähnelt, jedoch eine ausgeprägte Einschnürung im mittleren Bereich aufweist. Dabei ist die Plasmasäule an der Kathode breiter als an der Anode. Bei weiter zunehmendem Kontaktabstand kann sich die Plasmasäule schlie\ss lich in einen Anoden- und einen Kathodenjet (Anode and Cathode Jet) aufteilen. Dabei bilden sich zwei voneinander getrennte Plasmastrahlen aus, die jeweils von einer der beiden Elektroden ausgehen. All diese Formen des Metalldampfbogens sind in Abbildung \ref{Bogenformen} dargestellt.
+
+Die Kontraktion des Metalldampfbogens bei hohen Strömen lässt sich unter anderem durch den magnetischen Pinch-Effekt erklären. Der durch den Metalldampfbogen flie\ss ende Strom erzeugt ein azimutales Magnetfeld (also ein magnetisches Feld in Umfangsrichtung um den Metalldampfbogen), das mit der axialen Stromdichte des Plasmas wechselwirkt. Aus dem Ampe\`reschen Gesetz:
+\begin{equation}
+	\oint_{\partial A} \vec{B} \cdot \mathrm{d}\vec{s}
+	= \mu_0 I_{\mathrm{eingeschlossen}}
+\end{equation}
+folgt für die magnetische Flussdichte des azimutalen Magnetfelds somit:
+\begin{equation}
+	\vec{B}(r)=\frac{\mu_0 I_{\mathrm{eingeschlossen}}}{2 \cdot \pi \cdot r}
+\end{equation} , wobei r der Abstand zur Längsachsachse des Metalldampfbogens, $\vec{B}(r)$ die Flussdichte des aziumtalen magnetischen Feldes im Abstand r zur Metalldampfbogenachse und $I_{\mathrm{eingeschlossen}}$ ist der Gesamtstrom, der in einem Bereich mit dem Abstand r zur Längsachse des Metalldampfbogens flie\ss t, ist.
+\par Die daraus resultierende Lorentzkraft $ \vec{F}_\mathrm{L} = q \, (\vec{v} \times \vec{B})$ wirkt radial nach innen und führt zu einer Kompression der Plasmasäule. Mit zunehmender Stromstärke steigt die radiale Lorentzkraft, wodurch die Einschnürung des Metalldampfbogens begünstigt wird.\cite[S:153-156]{Slade2008VacuumInterrupter}
+
+Neben ihrer unterschiedlichen räumlichen Ausdehnung weisen der diffuse und der kontrahierte Metalldampfbogen auch hinsichtlich ihrer elektrischen und thermischen Eigenschaften sowie des Erosionsverhaltens der Elektroden deutliche Unterschiede auf.
+
+Der diffuse Metalldampfbogen zeichnet sich durch eine vergleichsweise geringe Leuchtintensität und eine niedrige Bogenspannung aus. Die Kathodenflecken sind dabei weit über die Kontaktoberfläche verteilt, sodass sich der Strom auf eine grö\ss ere Fläche verteilt\cite{7748756}. Während an der Kathode eine mä\ss ige Erosion auftritt, ist die Erosion der Anode praktisch vernachlässigbar.\cite[S:151]{Slade2008VacuumInterrupter}
+
+Im Gegensatz dazu weist der kontrahierte Metalldampfbogen eine deutlich höhere Lichtintensität und eine höhere Bogenspannung auf. Die Kathodenflecken konzentrieren sich auf einen vergleichsweise kleinen Bereich der Kontaktoberfläche\cite{7748756}. Dadurch kommt es zu einer stärkeren lokalen Beanspruchung der Elektroden. Während beim diffusen Lichtbogen hauptsächlich die Kathode Material liefert, wird beim kontrahierten Lichtbogen zusätzlich Material von der Anode in das Plasma eingebracht. Die Erosion beider Elektroden ist dabei vergleichbar stark ausgeprägt.\cite[S:151]{Slade2008VacuumInterrupter}
+\begin{figure}[h!]
+	\centering
+	\includegraphics[width=0.6\textwidth]{C:/Users/burgd/OneDrive/Bilder/Bogen}
+	\caption{Formen des Metalldampfbogens
+		(Quelle: \cite[S:6]{Lech2025VacuumArc})}
+	\label{Bogenformen}
+\end{figure}
 \newpage
 \subsection{Axiale Magnetfelder (AMF)}
 \newpage

@@ -121,6 +121,100 @@
       \endverb
       \keyw{Vacuum arcs;Switchgear;Switches;Magnetic switching;Magnetic fields;Interrupters;Vacuum technology;Electrodes;Magnetic circuits;Contactors}
     \endentry
+    \entry{Lech2025VacuumArc}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=ff04ee3137d73130fa8ad8c3aca946dc}{%
+           family={Lech},
+           familyi={L\bibinitperiod},
+           given={Michał},
+           giveni={M\bibinitperiod}}}%
+        {{hash=9d92f5d232904f2c1af122066eaeca10}{%
+           family={Węgierek},
+           familyi={W\bibinitperiod},
+           given={Paweł},
+           giveni={P\bibinitperiod}}}%
+      }
+      \strng{namehash}{b4db604cdac6447299d13292c29b119f}
+      \strng{fullhash}{b4db604cdac6447299d13292c29b119f}
+      \strng{fullhashraw}{b4db604cdac6447299d13292c29b119f}
+      \strng{bibnamehash}{b4db604cdac6447299d13292c29b119f}
+      \strng{authorbibnamehash}{b4db604cdac6447299d13292c29b119f}
+      \strng{authornamehash}{b4db604cdac6447299d13292c29b119f}
+      \strng{authorfullhash}{b4db604cdac6447299d13292c29b119f}
+      \strng{authorfullhashraw}{b4db604cdac6447299d13292c29b119f}
+      \field{labelalpha}{LEC25}
+      \field{sortinit}{L}
+      \field{sortinithash}{7c47d417cecb1f4bd38d1825c427a61a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Materials}
+      \field{number}{3}
+      \field{title}{Photographic Analysis of a Low-Current, Vacuum Electric Arc Using an Ultrafast Camera}
+      \field{volume}{18}
+      \field{year}{2025}
+      \field{pages}{693}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.3390/ma18030693
+      \endverb
+    \endentry
+    \entry{7748756}{inproceedings}{}{}
+      \name{author}{6}{}{%
+        {{hash=1d2b97acb15ce59ebc3cd9f1a805b709}{%
+           family={Popov},
+           familyi={P\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=22cd3de071422f088f32d93516fd181d}{%
+           family={Schneider},
+           familyi={S\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=d93b3117381f501335477e476dc97963}{%
+           family={Lavrinovich},
+           familyi={L\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=5ca3f5c700b1da3bcc052e137f85b4a4}{%
+           family={Batrakov},
+           familyi={B\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=3d6854e41d5a9b173a55f6ff0a93e4cd}{%
+           family={Gortschakow},
+           familyi={G\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=1729e9721f461fe9174da78e635b38a7}{%
+           family={Khakpour},
+           familyi={K\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{c7dffde292fa5920b9f700bdbed00439}
+      \strng{fullhash}{de465078d0e357369809844db77e68ee}
+      \strng{fullhashraw}{de465078d0e357369809844db77e68ee}
+      \strng{bibnamehash}{c7dffde292fa5920b9f700bdbed00439}
+      \strng{authorbibnamehash}{c7dffde292fa5920b9f700bdbed00439}
+      \strng{authornamehash}{c7dffde292fa5920b9f700bdbed00439}
+      \strng{authorfullhash}{de465078d0e357369809844db77e68ee}
+      \strng{authorfullhashraw}{de465078d0e357369809844db77e68ee}
+      \field{labelalpha}{POP16}
+      \field{sortinit}{P}
+      \field{sortinithash}{ff3bcf24f47321b42cb156c2cc8a8422}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2016 27th International Symposium on Discharges and Electrical Insulation in Vacuum (ISDEIV)}
+      \field{title}{Fast video registration of transition processes from diffuse mode to anode spot mode in high-current arc with copper-chromium electrodes}
+      \field{volume}{1}
+      \field{year}{2016}
+      \field{pages}{1\bibrangedash 4}
+      \range{pages}{4}
+      \verb{doi}
+      \verb 10.1109/DEIV.2016.7748756
+      \endverb
+      \keyw{Anodes;Cathodes;Discharges (electric);Plasmas;Vacuum arcs;Arc discharges}
+    \endentry
     \entry{Slade2008VacuumInterrupter}{book}{}{}
       \name{author}{1}{}{%
         {{hash=190264b5a4397aed28018e0b770dcdea}{%
