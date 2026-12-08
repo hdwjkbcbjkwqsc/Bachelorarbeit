@@ -19,6 +19,39 @@
 
 \refsection{0}
   \datalist[entry]{anyt/global//global/global/global}
+    \entry{1518968}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=32e61551e1b993abe1fe1e6491894dd0}{%
+           family={Chaly},
+           familyi={C\bibinitperiod},
+           given={A.M.},
+           giveni={A\bibinitperiod}}}%
+      }
+      \strng{namehash}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{fullhash}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{fullhashraw}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{bibnamehash}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{authorbibnamehash}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{authornamehash}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{authorfullhash}{32e61551e1b993abe1fe1e6491894dd0}
+      \strng{authorfullhashraw}{32e61551e1b993abe1fe1e6491894dd0}
+      \field{labelalpha}{CHA05}
+      \field{sortinit}{C}
+      \field{sortinithash}{4d103a86280481745c9c897c925753c0}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{IEEE Transactions on Plasma Science}
+      \field{number}{5}
+      \field{title}{Magnetic control of high current vacuum arcs with the aid of an axial magnetic field: a review}
+      \field{volume}{33}
+      \field{year}{2005}
+      \field{pages}{1497\bibrangedash 1503}
+      \range{pages}{7}
+      \verb{doi}
+      \verb 10.1109/TPS.2005.856512
+      \endverb
+      \keyw{Vacuum arcs;Magnetic fields;Cathodes;Voltage;Interrupters;Electrodes;Current density;Vacuum systems;Gas discharge devices;Axial magnetic field (AMF);cathode spots;high-current vacuum arc (HCVA)}
+    \endentry
     \entry{8928778}{inproceedings}{}{}
       \name{author}{1}{}{%
         {{hash=6c1fd14cd758e38cc3be0808874f01c6}{%
@@ -87,6 +120,48 @@
       \field{series}{Leitfaden der Elektrotechnik}
       \field{title}{Elektrische Energieverteilung}
       \field{year}{2005}
+    \endentry
+    \entry{4194863}{inproceedings}{}{}
+      \name{author}{3}{}{%
+        {{hash=52e4b4f857ccf18de27f348b8f0f35f7}{%
+           family={Jia},
+           familyi={J\bibinitperiod},
+           given={Shenli},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b65e64ab392fc8793e00e0b5099c16a9}{%
+           family={Shi},
+           familyi={S\bibinitperiod},
+           given={Zongqian},
+           giveni={Z\bibinitperiod}}}%
+        {{hash=94a5e64a850634ecfaf53890fea27be8}{%
+           family={Wang},
+           familyi={W\bibinitperiod},
+           given={Lijun},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{fullhash}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{fullhashraw}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{bibnamehash}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{authorbibnamehash}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{authornamehash}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{authorfullhash}{4357ad58b3e2f76fcd497849480803c8}
+      \strng{authorfullhashraw}{4357ad58b3e2f76fcd497849480803c8}
+      \field{labelalpha}{JIA06}
+      \field{sortinit}{J}
+      \field{sortinithash}{b2f54a9081ace9966a7cb9413811edb4}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{2006 International Symposium on Discharges and Electrical Insulation in Vacuum}
+      \field{title}{Experimental Investigation and Simulation of Vacuum Arc under Axial Magnetic Field: A Review}
+      \field{volume}{1}
+      \field{year}{2006}
+      \field{pages}{267\bibrangedash 272}
+      \range{pages}{6}
+      \verb{doi}
+      \verb 10.1109/DEIV.2006.357283
+      \endverb
+      \keyw{Vacuum arcs;Magnetic fields;Cascading style sheets;Cathodes;Plasma materials processing;Electrodes;Plasma density;Current density;Anodes;Voltage}
     \endentry
     \entry{4316247}{article}{}{}
       \name{author}{1}{}{%
