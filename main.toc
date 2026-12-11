@@ -16,18 +16,18 @@
 \contentsline {section}{\numberline {2}Grundlagen}{2}{section.2}%
 \contentsline {subsection}{\numberline {2.1}Vakuumleistungsschalter}{2}{subsection.2.1}%
 \contentsline {subsection}{\numberline {2.2}Physikalische Grundlagen des Metalldampfbogens}{4}{subsection.2.2}%
-\contentsline {subsection}{\numberline {2.3}diffuser und kontrahierter Metalldampfbogen}{5}{subsection.2.3}%
-\contentsline {subsection}{\numberline {2.4}Axiale Magnetfelder (AMF)}{7}{subsection.2.4}%
-\contentsline {subsection}{\numberline {2.5}AMF-Kontakte: Aufbau und Funktionsweise}{10}{subsection.2.5}%
-\contentsline {section}{\numberline {3}Arbeiten mit \LaTeX }{11}{section.3}%
-\contentsline {subsection}{\numberline {3.1}Verwendung der Bibliografie und Zitierweise}{11}{subsection.3.1}%
-\contentsline {subsubsection}{\numberline {3.1.1}Ausschluss einzelner Felder bei Bibliografieeinträgen}{12}{subsubsection.3.1.1}%
-\contentsline {subsection}{\numberline {3.2}Verwendung des Abkürzungs- und Symbolverzeichnisses}{13}{subsection.3.2}%
-\contentsline {subsection}{\numberline {3.3}Bilder}{13}{subsection.3.3}%
-\contentsline {subsection}{\numberline {3.4}Tabellen}{16}{subsection.3.4}%
-\contentsline {subsection}{\numberline {3.5}Formeln}{16}{subsection.3.5}%
-\contentsline {section}{\numberline {4}Ein weiteres Kapitel, another chapter}{17}{section.4}%
-\contentsline {section}{\nonumberline Literaturverzeichnis}{18}{section*.17}%
+\contentsline {subsection}{\numberline {2.3}diffuser und kontrahierter Metalldampfbogen}{6}{subsection.2.3}%
+\contentsline {subsection}{\numberline {2.4}Axiale Magnetfelder (AMF)}{8}{subsection.2.4}%
+\contentsline {subsection}{\numberline {2.5}AMF-Kontakte: Aufbau und Funktionsweise}{12}{subsection.2.5}%
+\contentsline {section}{\numberline {3}Arbeiten mit \LaTeX }{15}{section.3}%
+\contentsline {subsection}{\numberline {3.1}Verwendung der Bibliografie und Zitierweise}{15}{subsection.3.1}%
+\contentsline {subsubsection}{\numberline {3.1.1}Ausschluss einzelner Felder bei Bibliografieeinträgen}{16}{subsubsection.3.1.1}%
+\contentsline {subsection}{\numberline {3.2}Verwendung des Abkürzungs- und Symbolverzeichnisses}{17}{subsection.3.2}%
+\contentsline {subsection}{\numberline {3.3}Bilder}{17}{subsection.3.3}%
+\contentsline {subsection}{\numberline {3.4}Tabellen}{20}{subsection.3.4}%
+\contentsline {subsection}{\numberline {3.5}Formeln}{20}{subsection.3.5}%
+\contentsline {section}{\numberline {4}Ein weiteres Kapitel, another chapter}{21}{section.4}%
+\contentsline {section}{\nonumberline Literaturverzeichnis}{22}{section*.21}%
 \contentsline {section}{\numberline {A}Anhang}{i}{appendix.A}%
-\contentsline {subsection}{\numberline {A.1}Unterkapitel}{i}{subsection.A.1}%
+\contentsline {subsection}{\numberline {A.1}Herleitung der Überspannung bei vorzeitigem Abriss des Metalldampfbogens}{i}{subsection.A.1}%
 \providecommand \tocbasic@end@toc@file {}\tocbasic@end@toc@file 

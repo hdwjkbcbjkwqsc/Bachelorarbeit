@@ -10,8 +10,256 @@
 \section{Anhang}
 \label{sec:attachment}
 
-\subsection{Unterkapitel}
-\label{subsec:unterkapitel}
+\subsection{Herleitung der Überspannung bei vorzeitigem Abriss des Metalldampfbogens}
+\label{subsec:Herleitung der Überspannung bei vorzeitigem Abriss des Metalldampfbogens}
+Die Bedeutung einer ausreichenden Metalldampfbildung während des Öffnungsvorgangs wird deutlich, wenn man die Folgen eines vorzeitigen Abrisses des Metalldampfbogens betrachtet. Dieser kann zu einer Überspannung am Leistungsschalter führen. Zur Veranschaulichung dient das Ersatzschaltbild in Abbildung \ref{ESB_TRV}. Die Spannungsquelle $u_R(t)$ repräsentiert die Netzspannung, $\text{L}$ die Leitungsinduktivität und $\text{R}_p$ die ohmschen Verluste. Der Schalter S steht für den Leistungsschalter, $\text{R}_L$ für die Last und C für die parasitäre Kapazität des Leiters gegen Erde.
+
+Ein vorzeitiger Abriss des Metalldampfbogens entspricht einer Öffnung des Schalters, während der Schalterstrom noch grö\ss er als null ist, und kann dadurch eine Überspannung an den geöffneten Schalterkontakten verursachen. Die dabei entstehende Spannung über dem Schalter S wird im Folgenden näher untersucht.
+\begin{figure}[h!]
+	\centering
+	\begin{circuitikz}
+		% Spannungsquelle und Zuleitung
+		\draw
+		(0,0) to[sV, l=$u_R(t)$] (0,3)
+		to[L, l=$L$] (2,3)
+		to[R, l=$R_p$] (4,3)
+		-- (7,3);
+		
+		% Untere Rueckleitung
+		\draw (0,0) -- (7,0);
+		
+		% Schalter und Last in einem gemeinsamen Zweig
+		\draw
+		(4,3) to[nos, l=$S$] (4,1.5)
+		to[R, l=$R_L$] (4,0);
+		
+		% Kondensator parallel zum gesamten Lastzweig
+		\draw
+		(7,3) to[C, l=$C$] (7,0);
+		
+		% Erdung
+		\draw (7,0) node[ground] {};
+		
+	\end{circuitikz}
+	\caption{Ersatzschaltbild zur Untersuchung der Überspannung infolge eines instabilen Metalldampfbogens}
+	\label{ESB_TRV}
+\end{figure}
+Für die Herleitung wird der Zeitpunkt des vorzeitigen Abrisses des Metalldampfbogens als \(t=0\) festgelegt. Dieser entspricht einer Öffnung des Schalters \(S\). Unmittelbar nach der Öffnung flie\ss t der zuvor durch die Last \(R_L\) und den Schalter \(S\) flie\ss ende Strom in die Kapazität \(C\).
+
+Mit der Maschenregel ergibt sich:
+
+\begin{equation}
+	u_R(t)=u_L(t)+u_{R_p}(t)+u_C(t)
+\end{equation}
+
+Bei geöffnetem Schalter gilt:
+~\begin{equation}
+	u_L(t)=L\frac{\mathrm{d}i(t)}{\mathrm{d}t}
+\end{equation}
+
+\begin{equation}
+	u_{R_p}(t)=R_p i(t)
+\end{equation}
+
+\begin{equation}
+	i(t)=C\frac{\mathrm{d}u_C(t)}{\mathrm{d}t}
+\end{equation}
+
+Einsetzen in die Maschengleichung liefert:
+
+\begin{equation}
+	u_R(t)=LC\frac{\mathrm{d}^2u_C(t)}{\mathrm{d}t^2}
+	+R_pC\frac{\mathrm{d}u_C(t)}{\mathrm{d}t}
+	+u_C(t)
+\end{equation}
+
+Da nach dem Öffnen des Schalters kein Strom durch den Lastwiderstand \(R_L\) flie\ss t, entspricht die Kondensatorspannung der Spannung über dem Schalter:
+
+\begin{equation}
+	u_S(t)=u_C(t)
+\end{equation}
+
+Damit ergibt sich die Differentialgleichung:
+
+\begin{equation}
+	\boxed{
+		LC\frac{\mathrm{d}^2u_S(t)}{\mathrm{d}t^2}
+		+R_pC\frac{\mathrm{d}u_S(t)}{\mathrm{d}t}
+		+u_S(t)=u_R(t)
+	}
+\end{equation}
+
+
+Im Folgenden wird die Differentialgleichung:
+
+\begin{equation}
+	LC\frac{\mathrm{d}^2u(t)}{\mathrm{d}t^2}
+	+R_pC\frac{\mathrm{d}u(t)}{\mathrm{d}t}
+	+u(t)
+	=U_R\sin(\omega t)
+\end{equation}
+
+mit den Anfangsbedingungen
+
+\begin{equation}
+	u(0)=0,\qquad
+	\dot{u}(0)=\frac{i_r}{C}.
+\end{equation}
+
+mithilfe der Laplace-Transformation gelöst.
+
+Für die erste und zweite Ableitung gelten folgende Transformationsregeln:
+
+\begin{equation}
+	\mathcal{L}\{\dot{u}(t)\}
+	=sU(s)-u(0)
+\end{equation}
+
+\begin{equation}
+	\mathcal{L}\{\ddot{u}(t)\}
+	=s^2U(s)-su(0)-\dot{u}(0).
+\end{equation}
+
+Die Laplace-Transformation der sinusförmigen Netzspannung lautet:
+
+\begin{equation}
+	\mathcal{L}\{U_R\sin(\omega t)\}
+	=\frac{U_R\omega}{s^2+\omega^2}.
+\end{equation}
+
+Einsetzen der Anfangsbedingungen ergibt:
+
+\begin{equation}
+	LC\left(s^2U(s)-\frac{i_r}{C}\right)
+	+R_pCsU(s)+U(s)
+	=
+	\frac{U_R\omega}{s^2+\omega^2}.
+\end{equation}
+
+Nach Zusammenfassen und Umstellen nach \(U(s)\) folgt:
+
+\begin{equation}
+	U(s)=
+	\frac{Li_r}{LCs^2+R_pCs+1}
+	+
+	\frac{U_R\omega}
+	{(s^2+\omega^2)(LCs^2+R_pCs+1)}.
+\end{equation}
+
+
+
+Zur Vereinfachung werden die Dämpfungskonstante \(\alpha\) und die ungedämpfte Eigenkreisfrequenz \(\omega_0\) definiert:
+
+\begin{equation}
+	\alpha=\frac{R_p}{2L},
+	\qquad
+	\omega_0=\frac{1}{\sqrt{LC}}.
+\end{equation}
+
+Durch quadratische Ergänzung lässt sich der Nenner des zweiten Summanden umformen:
+
+\begin{equation}
+	s^2+\frac{R_p}{L}s+\frac{1}{LC}
+	=(s+\alpha)^2+\omega_d^2
+\end{equation}
+
+mit der gedämpften Eigenkreisfrequenz
+
+\begin{equation}
+	\omega_d=\sqrt{\omega_0^2-\alpha^2}.
+\end{equation}
+
+Damit erhält man:
+
+\begin{equation}
+	U(s)=
+	\frac{i_r}{C}
+	\frac{1}{(s+\alpha)^2+\omega_d^2}
+	+
+	\frac{U_R\omega}{LC}
+	\frac{1}
+	{(s^2+\omega^2)((s+\alpha)^2+\omega_d^2)}.
+\end{equation}
+
+
+
+Die beiden Summanden werden getrennt rücktransformiert.
+
+Für den ersten Summanden wird das bekannte Laplace-Paar
+
+\begin{equation}{
+		\mathcal{L}^{-1}
+		\left\{
+		\frac{1}{(s+\alpha)^2+\omega_d^2}
+		\right\}
+		=
+		\frac{1}{\omega_d}e^{-\alpha t}\sin(\omega_dt)}
+\end{equation}
+
+verwendet. Damit ergibt sich:
+
+\begin{equation}
+	u_1(t)=
+	\frac{i_r}{C\omega_d}
+	e^{-\alpha t}\sin(\omega_dt).
+\end{equation}
+
+Der zweite Summand enthält das Produkt zweier Funktionen im Laplace-Bereich. Für dessen Rücktransformation wird daher der Faltungssatz angewendet:
+
+\begin{equation}
+	\mathcal{L}^{-1}\{F(s)G(s)\}
+	=
+	\int_0^t f(\tau)g(t-\tau)\,\mathrm{d}\tau.
+\end{equation}
+
+Mit
+
+\begin{equation}
+	f(t)=\sin(\omega t)
+\end{equation}
+
+und
+
+\begin{equation}
+	g(t)=\frac{1}{\omega_d}e^{-\alpha t}\sin(\omega_dt)
+\end{equation}
+
+folgt:
+
+\begin{equation}
+	u_2(t)=
+	\frac{U_R}{LC\omega_d}
+	\int_0^t
+	e^{-\alpha(t-\tau)}
+	\sin\left(\omega_d(t-\tau)\right)
+	\sin(\omega\tau)\,\mathrm{d}\tau.
+\end{equation}
+
+
+
+Durch Addition der beiden Lösungsanteile ergibt sich die Spannung im Zeitbereich zu:
+
+
+
+\begin{equation}
+	\boxed{
+		\begin{aligned}
+			u(t)={}&
+			\frac{i_r}{C\omega_d}
+			e^{-\alpha t}\sin(\omega_dt)\\
+			&+
+			\frac{U_R}{LC\omega_d}
+			\int_0^t
+			e^{-\alpha(t-\tau)}
+			\sin\left(\omega_d(t-\tau)\right)
+			\sin(\omega\tau)\,\mathrm{d}\tau.
+		\end{aligned}
+	}
+\end{equation}
+
+
+
+Aus dem ersten Term wird ersichtlich, dass die anfängliche Überspannung mit zunehmendem Unterbrechungsstrom $\text{i}_r$ ansteigt. Ein grö\ss erer Unterbrechungsstrom führt somit zu einer höheren Überspannung an den Schalterkontakten \cite[S:190-193]{Slade2008VacuumInterrupter}.
 
 \blindtext[1]
 
