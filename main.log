@@ -1,4 +1,4 @@
-This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.11.23)  11 DEC 2026 23:25
+This is LuaHBTeX, Version 1.24.0 (MiKTeX 25.12) (format=lualatex 2026.11.23)  11 DEC 2026 23:42
  restricted system commands enabled.
 **main.tex
 (./main.tex
@@ -2815,8 +2815,8 @@ Here is how much of LuaTeX's memory you used:
  7813 words of node memory still in use:
    7 hlist, 2 vlist, 2 rule, 15 glue, 933 kern, 1 glyph, 762 attribute, 103 glue
 _spec, 383 attribute_list, 2 write, 10 pdf_action nodes
-   avail lists: 1:3,2:2746,3:859,4:336,5:1016,6:153,7:9783,8:74,9:1969,10:13,11:
-1207,12:1
+   avail lists: 1:3,2:2746,3:859,4:338,5:1016,6:153,7:9781,8:74,9:1969,10:13,11:
+1205,12:1
  91742 multiletter control sequences out of 65536+600000
  144 fonts using 9799591 bytes
  113i,23n,107p,11310b,3078s stack positions out of 10000i,1000n,20000p,200000b,200000s
@@ -2841,7 +2841,7 @@ rams/MiKTeX/fonts/type1/urw/arial/ua1r8a.pfb><C:/Users/burgd/AppData/Local/Progr
 ams/MiKTeX/fonts/type1/urw/arial/ua1ri8a.pfb><C:/Users/burgd/AppData/Local/Progr
 ams/MiKTeX/fonts/type1/urw/helvetic/uhvr8a.pfb><C:/Users/burgd/AppData/Local/Pro
 grams/MiKTeX/fonts/type1/urw/helvetic/uhvro8a.pfb>
-Output written on main.pdf (41 pages, 1979026 bytes).
+Output written on main.pdf (41 pages, 1979032 bytes).
 
 PDF statistics: 781 PDF objects out of 1000 (max. 8388607)
  192 named destinations out of 1000 (max. 1048576)
